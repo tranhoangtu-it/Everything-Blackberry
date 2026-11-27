@@ -83,6 +83,19 @@ Whether you're a **newcomer** who just unboxed a BlackBerry Classic, a **develop
 
 ---
 
+## 🗺️ Knowledge Map & Workflow
+
+```mermaid
+flowchart LR
+  Start[Unboxed BB10 / Legacy Device] --> Survival[01 Survival Guide: Bypass Setup & Fix Certs]
+  Survival --> Apps[Sideload .bar & Working APKs + IMAP/SMTP]
+  Survival --> Dev[02 Development Suite: Momentics / Cascades / Qt]
+  Specs[03 Device Museum JSON Specs] --- Archive[04 Tools & Autoloaders]
+  History[05 Community & RIM Timeline] --- Survival
+```
+
+---
+
 ## 📁 Repository Structure
 
 ```
