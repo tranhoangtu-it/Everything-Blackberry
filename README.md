@@ -21,6 +21,10 @@
 [![Status](https://img.shields.io/badge/Status-Active%202026-brightgreen)](#current-status-2026)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-blue)](CONTRIBUTING.md)
 
+<p align="center">
+  <img src="assets/quickstart-demo.svg" alt="Everything-BlackBerry Archive Navigation Overview" width="820" />
+</p>
+
 ---
 
 ## 🎯 Value Proposition
